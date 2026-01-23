@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Bằng chứng</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Bằng chứng bạo lực học đường</h1>
+</header>
+
+<nav>
+  <a href="index.html">Trang chủ</a>
+  <a href="nguyennhan.html">Nguyên nhân</a>
+  <a href="giaiphap.html">Giải pháp</a>
+  <a href="gioithieu.html">Giới thiệu</a>
+  <a href="bangchung.html">Bằng chứng</a>
+</nav>
+
+<div class="container">
+  <div class="card">
+    <h2>Hình ảnh thực tế (cảnh báo)</h2>
+
+    <div class="gallery">
+      <img src="images/1.jpg" onclick="zoom(this)">
+      <img src="images/2.jpg" onclick="zoom(this)">
+      <img src="images/3.jpg" onclick="zoom(this)">
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="modal" onclick="closeZoom()">
+  <img id="big">
+</div>
+
+<script>
+function zoom(img) {
+  document.getElementById("modal").style.display = "block";
+  document.getElementById("big").src = img.src;
+}
+
+function closeZoom() {
+  document.getElementById("modal").style.display = "none";
+}
+</script>
+
+<footer>Website dự thi – Học sinh lớp 7</footer>
+</body>
+</html>
